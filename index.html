@@ -1,0 +1,20 @@
+---
+layout: default
+title: Blog
+---
+<section class="hero">
+  <div class="wrap">
+    <h1>Automação Inteligente com IA, na prática</h1>
+    <p>Ideias, guias e bastidores para quem quer automatizar processos, aumentar a produtividade e reduzir custos.</p>
+  </div>
+</section>
+<section class="wrap lista">
+  {% for post in site.posts %}
+  <a class="card" href="{{ post.url | relative_url }}">
+    {% if post.categoria %}<span class="tag">{{ post.categoria }}</span>{% endif %}
+    <h2>{{ post.title }}</h2>
+    <p>{{ post.resumo }}</p>
+    <span class="meta">{{ post.date | date: '%d/%m/%Y' }} · Ler artigo →</span>
+  </a>
+  {% endfor %}
+</section>

@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="wrap post">
+  <p class="voltar"><a href="{{ '/' | relative_url }}">← Todos os artigos</a></p>
+  {% if page.categoria %}<span class="tag">{{ page.categoria }}</span>{% endif %}
+  <h1>{{ page.title }}</h1>
+  <p class="meta">{{ page.date | date: '%d/%m/%Y' }} · {{ page.autor | default: 'Equipe ConectarGente' }} · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min de leitura</p>
+  {% if page.resumo %}<p class="lead">{{ page.resumo }}</p>{% endif %}
+  <div class="conteudo">{{ content }}</div>
+</article>

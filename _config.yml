@@ -1,0 +1,13 @@
+title: Blog ConectarGente
+description: Automação Inteligente com IA na prática, para empresas de todos os tamanhos.
+url: https://conectargente.github.io
+baseurl: /blog
+lang: pt-BR
+timezone: America/Sao_Paulo
+permalink: /:year/:month/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+site_url_main: https://conectargente.com.br/
+whatsapp_comercial: https://wa.me/5531996205625?text=Ol%C3%A1!%20Vim%20pelo%20blog%20e%20quero%20conhecer%20as%20solu%C3%A7%C3%B5es.
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
